@@ -22,8 +22,9 @@ services:
           redis={url=redis://redis:6379}
         }
       - SMTP_HOST=smtp.gmail.com
-      - SMTP_USERNAME=
-      - SMTP_PASSWORD=
+      - SMTP_USERNAME=paris.liakos@gmail.com
+      - SMTP_PASSWORD=okks qghu trly qwot
+      - FOO
     ports:
       - 8000:8000
     volumes:
